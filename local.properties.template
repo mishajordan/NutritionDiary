@@ -1,0 +1,7 @@
+# Android Studio usually creates local.properties automatically.
+# Keep the real local.properties file only on your computer and do not send it in archives.
+# Example:
+# sdk.dir=C\:\\Users\\Misha\\AppData\\Local\\Android\\Sdk
+
+GIGACHAT_CLIENT_ID=your_client_id_here
+GIGACHAT_CLIENT_SECRET=your_client_secret_here
